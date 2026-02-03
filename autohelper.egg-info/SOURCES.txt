@@ -1,0 +1,17 @@
+LICENSE
+README.md
+setup.py
+autohelper/__init__.py
+autohelper/cli.py
+autohelper.egg-info/PKG-INFO
+autohelper.egg-info/SOURCES.txt
+autohelper.egg-info/dependency_links.txt
+autohelper.egg-info/entry_points.txt
+autohelper.egg-info/requires.txt
+autohelper.egg-info/top_level.txt
+autohelper/ai/__init__.py
+autohelper/ai/ai_connector.py
+core/__init__.py
+core/browser_controller.py
+core/ocr_processor.py
+core/web_content_reader.py

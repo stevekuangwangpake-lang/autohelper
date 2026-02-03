@@ -1,0 +1,3 @@
+[console_scripts]
+autohelper = autohelper.cli:main
+
